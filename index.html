@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Maxi Roll & Tea – Cotonou</title>
+<meta name="description" content="Shawarma, Pizza, Burger et Bubble Tea faits maison à Cotonou. Commande sur WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><a href="#top">Maxi Roll & Tea</a><a href="#menu">Menu</a><a href="#contact">Contact</a></nav>
+<header id="top">
+  <div class="copy">
+    <h1>Maxi Roll<br>& Tea</h1>
+    <p>Shawarma, Pizza, Burger & Bubble Tea - Fait Maison à Cotonou</p>
+    <div class="row"><a class="btn wa" target="_blank" rel="noopener">Commander sur WhatsApp</a><a class="btn line" href="#menu">Voir le Menu</a></div>
+  </div>
+  <div class="orbit" aria-hidden="true"></div>
+</header>
+<ul class="adv"><li>Livraison rapide</li><li>Ingrédients frais</li><li>Ouvert 6j/7 jusqu’à 22h</li></ul>
+<div class="band" aria-hidden="true"><p data-speed="-.5"></p><p data-speed=".5"></p></div>
+<section id="menu">
+  <h2>The menu.</h2>
+  <div class="tabs" role="tablist"><i></i></div>
+  <div id="wheel"><h3 id="cat"></h3></div>
+  <p class="hint">Touche un plat pour l’agrandir. Glisse pour faire tourner.</p>
+</section>
+<section id="promo" class="reveal"><h2>Promo du jour</h2><h3 id="promoText"></h3><a class="btn light wa" target="_blank" rel="noopener">J’en profite</a></section>
+<section class="reveal"><h2>Ils ont goûté.</h2><div class="grid" id="reviews"></div><div id="gallery"></div></section>
+<section id="contact" class="reveal">
+  <h2>Passe nous voir.</h2>
+  <p>Cadjehoun, en face de l’aéroport international de Cotonou<br>6j/7, du mardi au dimanche, de 10h à 22h</p>
+  <div class="row"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cadjehoun+a%C3%A9roport+international+de+Cotonou">Ouvrir Google Maps</a><a class="btn line" id="call">Appeler</a></div>
+</section>
+<dialog id="product"><button class="close" aria-label="Fermer">×</button><img alt=""><div><h3></h3><p></p><strong></strong><button class="btn add">+ Ajouter</button></div></dialog>
+<details id="cart" hidden><summary></summary><div id="lines"></div><input id="area" placeholder="Ton quartier" aria-label="Ton quartier"><a class="btn" id="send" target="_blank" rel="noopener">Commander</a></details>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
